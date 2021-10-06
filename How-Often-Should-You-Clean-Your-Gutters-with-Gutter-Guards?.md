@@ -43,6 +43,7 @@ Gutters work best when they're cleaned regularly which you can do yourself using
 
 ## Conclusion
 
-Your gutters are an important part of your property. They keep the rainwater from damaging your home and they provide a way for water to flow off your roof so it doesn’t get in the house. If you live in an area with heavy rains, gutter guards can help protect them even more by preventing leaves, pine needles, twigs or other debris that could clog up the gutters if not cleaned out periodically. 
+Your gutters are an important part of your property. They keep the rainwater from damaging your home and they provide a way for water to flow off your roof so it doesn’t get in the house. If you live in an area with heavy rains, gutter guards can help protect them even more by preventing leaves, pine needles, twigs or other debris that could clog up the gutters if not cleaned out periodically.
+
 The frequency will depend on how often there is precipitation where you live but typically once per year should be sufficient unless there has been any recent construction done near them (in which case checking every 6 months may be necessary). Have questions about when to clean? Contact us today!
 
